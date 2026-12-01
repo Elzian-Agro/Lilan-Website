@@ -1919,6 +1919,24 @@ const impacts = [
 
   {
     filter: "filter-innovation-social",
+    id: "3.170",
+    title: "Future Managers at the Institute of Management Technology (IMT) Ghaziabad Learn to Build Businesses That Solve Social Problems",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "Empowering Future Leaders Through Social Entrepreneurship and Innovation",
+        image: "assets/img/impact/innovation-social/Empowering Future Leaders Through Social Entrepreneurship and Innovation.jpg",
+        description:
+          "My last visit to New Delhi centred on the AI Impact Summit, but the highlight for me was volunteering as a facilitator for a Social Entrepreneurship session at the Institute of Management Technology, Ghaziabad...",
+        link: "https://lnkd.in/p/gtZumXBv",
+        backup_image: "https://drive.google.com/file/d/1Cw_ZXq-isxNCPrM06IsKBUs-CLcUXs6l/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-innovation-social",
     id: "3.169",
     title: "Youth Ecopreneur Participation at the UN Convention to Combat Desertification COP",
     slides: [
@@ -5278,6 +5296,44 @@ const impacts = [
 
   {
     filter: "filter-food-agriculture",
+    id: "4.112",
+    title: "Podcasting Rooted in Indigenous Wisdom: Restoring Our Land, Reconnecting with Nature, and Cultivating Equality",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "Intergenerational Collaboration Initiative",
+        source_link: "https://www.linkedin.com/company/intergenerational-initiative/posts/",
+        title: "Indigenous Wisdom: Restoring Our Connection with Land and Nature",
+        image:
+          "assets/img/impact/food-agriculture-forestry/Indigenous Wisdom Restoring Our Connection with Land and Nature.jpg",
+        description:
+          "What can Indigenous wisdom teach us about restoring our relationship with the land and building a more sustainable and equitable future?",
+        link: "https://lnkd.in/p/gzJpBRQn",
+        backup_image: "https://drive.google.com/file/d/1nUf47rTsVV3SM-JB0JS52oLZ1GsN2GPp/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-food-agriculture",
+    id: "4.111",
+    title: "Podcasting Beyond Fear: Cultivating Courage for a Sustainable Agricultural Future",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "Overcoming Fear to Drive Innovation in Sustainable Agriculture",
+        image:
+          "assets/img/impact/food-agriculture-forestry/Overcoming Fear to Drive Innovation in Sustainable Agriculture.jpg",
+        description:
+          "What if one of the biggest barriers to sustainable agriculture isn't a lack of technology, resources, or knowledge, but fear itself?",
+        link: "https://lnkd.in/p/gBS3ZytY",
+        backup_image: "https://drive.google.com/file/d/1IzS-0qBurnn7iwwTVuDko9-DbR0oTF8h/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-food-agriculture",
     id: "4.110",
     title: "Youth Ecopreneur Participation at the UN Convention to Combat Desertification COP",
     slides: [
@@ -8113,6 +8169,25 @@ const impacts = [
     ],
   },
 
+  {
+    filter: "filter-climate-environmental",
+    id: "6.125",
+    title: "Podcasting Rooted in Indigenous Wisdom: Restoring Our Land, Reconnecting with Nature, and Cultivating Equality",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "Intergenerational Collaboration Initiative",
+        source_link: "https://www.linkedin.com/company/intergenerational-initiative/posts/",
+        title: "Indigenous Wisdom: Restoring Our Connection with Land and Nature",
+        image:
+          "assets/img/impact/climate-environmental/Indigenous Wisdom Restoring Our Connection with Land and Nature.jpg",
+        description:
+          "What can Indigenous wisdom teach us about restoring our relationship with the land and building a more sustainable and equitable future?",
+        link: "https://lnkd.in/p/gzJpBRQn",
+        backup_image: "https://drive.google.com/file/d/1nUf47rTsVV3SM-JB0JS52oLZ1GsN2GPp/view?usp=sharing",
+      },
+    ],
+  },
   {
     filter: "filter-climate-environmental",
     id: "6.124",
@@ -12368,6 +12443,25 @@ const impacts = [
 
   {
     filter: "filter-leadership-economic",
+    id: "8.134",
+    title: "Future Managers at the Institute of Management Technology (IMT) Ghaziabad Learn to Build Businesses That Solve Social Problems",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "Empowering Future Leaders Through Social Entrepreneurship and Innovation",
+        image:
+          "assets/img/impact/leadership-economic/Empowering Future Leaders Through Social Entrepreneurship and Innovation.jpg",
+        description:
+          "My last visit to New Delhi centred on the AI Impact Summit, but the highlight for me was volunteering as a facilitator for a Social Entrepreneurship session at the Institute of Management Technology, Ghaziabad...",
+        link: "https://lnkd.in/p/gtZumXBv",
+        backup_image: "https://drive.google.com/file/d/1Cw_ZXq-isxNCPrM06IsKBUs-CLcUXs6l/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-leadership-economic",
     id: "8.133",
     title: "Business, Finance, Development, and the Restoration Ecosystem Related Discussions with Youth Ecopreneurs",
     slides: [
@@ -14964,6 +15058,25 @@ const impacts = [
 
   {
     filter: "filter-youth-women-empowerment",
+    id: "9.91",
+    title: "Future Managers at the Institute of Management Technology (IMT) Ghaziabad Learn to Build Businesses That Solve Social Problems",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "Empowering Future Leaders Through Social Entrepreneurship and Innovation",
+        image:
+          "assets/img/impact/youth-women-empowerment/Empowering Future Leaders Through Social Entrepreneurship and Innovation.jpg",
+        description:
+          "My last visit to New Delhi centred on the AI Impact Summit, but the highlight for me was volunteering as a facilitator for a Social Entrepreneurship session at the Institute of Management Technology, Ghaziabad...",
+        link: "https://lnkd.in/p/gtZumXBv",
+        backup_image: "https://drive.google.com/file/d/1Cw_ZXq-isxNCPrM06IsKBUs-CLcUXs6l/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-youth-women-empowerment",
     id: "9.90",
     title: "Youth Ecopreneur Participation at the UN Convention to Combat Desertification COP",
     slides: [
@@ -17445,6 +17558,24 @@ const impacts = [
 
   {
     filter: "filter-aerospace-outer-space",
+    id: "11.14",
+    title: "Shadow the Scientists, a program of CREST at the University of California, Santa Cruz",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "Exploring the Universe Through Real-Time Astronomy and Scientific Collaboration",
+        image: "assets/img/impact/aerospace-outer-space/Exploring the Universe Through Real-Time Astronomy and Scientific Collaboration.jpg",
+        description:
+          "I recently had the privilege of joining astronomers at the W. M. Keck Observatory Headquarters in Waimea, Hawai'i, through Shadow the Scientists, a program of CREST at the University of California, Santa Cruz. The program connects students and educators live with researchers as they work, so people can watch real science happen in real time...",
+        link: "https://lnkd.in/p/gG9dhJrt",
+        backup_image: "https://drive.google.com/file/d/1fDMa6aQM6IGZFxt6c4hj6SSCekiCHngb/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-aerospace-outer-space",
     id: "11.13",
     title: "Total Solar Eclipse Observance",
     slides: [
@@ -18050,6 +18181,24 @@ const impacts = [
 
   {
     filter: "filter-arts-philosophy-mindfulness-inner-development-goals",
+    id: "13.32",
+    title: "Engagement with the Inner Development Goals Transition Forum",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "The Journey of Transition: Connection, Reflection and Collective Growth",
+        image: "assets/img/impact/arts-philosophy-mindfulness/The Journey of Transition Connection, Reflection and Collective Growth.jpg",
+        description:
+          "Tomorrow, the Transition Working Group holds its last Transition Forum. 🐘🌊 Transition isn't a station we arrive at. It's the path, and it keeps moving...",
+        link: "https://lnkd.in/p/g-HxRKD8",
+        backup_image: "https://drive.google.com/file/d/1gGm581av_LJnMYnwiYNHALix5_uhyAv4/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-arts-philosophy-mindfulness-inner-development-goals",
     id: "13.31",
     title: "Engagement with the Caux Inner Development Goals Forum",
     slides: [
@@ -18614,6 +18763,44 @@ const impacts = [
 
   {
     filter: "filter-journalism-media-mass-communication",
+    id: "14.31",
+    title: "Podcasting Rooted in Indigenous Wisdom: Restoring Our Land, Reconnecting with Nature, and Cultivating Equality",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "Intergenerational Collaboration Initiative",
+        source_link: "https://www.linkedin.com/company/intergenerational-initiative/posts/",
+        title: "Indigenous Wisdom: Restoring Our Connection with Land and Nature",
+        image:
+          "assets/img/impact/journalism-media-mass-communication/Indigenous Wisdom Restoring Our Connection with Land and Nature.jpg",
+        description:
+          "What can Indigenous wisdom teach us about restoring our relationship with the land and building a more sustainable and equitable future?",
+        link: "https://lnkd.in/p/gzJpBRQn",
+        backup_image: "https://drive.google.com/file/d/1nUf47rTsVV3SM-JB0JS52oLZ1GsN2GPp/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-journalism-media-mass-communication",
+    id: "14.30",
+    title: "Podcasting Beyond Fear: Cultivating Courage for a Sustainable Agricultural Future",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "Overcoming Fear to Drive Innovation in Sustainable Agriculture",
+        image:
+          "assets/img/impact/journalism-media-mass-communication/Overcoming Fear to Drive Innovation in Sustainable Agriculture.jpg",
+        description:
+          "What if one of the biggest barriers to sustainable agriculture isn't a lack of technology, resources, or knowledge, but fear itself?",
+        link: "https://lnkd.in/p/gBS3ZytY",
+        backup_image: "https://drive.google.com/file/d/1IzS-0qBurnn7iwwTVuDko9-DbR0oTF8h/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-journalism-media-mass-communication",
     id: "14.29",
     title: "Reporting Youth Ecopreneur Participation at the UN Convention to Combat Desertification COP",
     slides: [
@@ -18780,6 +18967,18 @@ const impacts = [
           "UNCCD and One World Media are proud to announce the five digital content creators and journalists selected for the G20 Fellowship – Voices for Land, a new initiative to support original storytellin...",
         link: "https://oneworldmedia.org.uk/latest/five-digital-content-creators-and-journalists-announced-for-the-g20-fellowship-voices-for-land/",
         backup_image: "https://drive.google.com/file/d/1g6Kdp6pkqMI6Wttr7-UBAkHO14EGudph/view?usp=sharing",
+      },
+      {
+        date: "July 2026",
+        source_name: "One World Media",
+        source_link: "https://www.instagram.com/oneworldm/",
+        title: "Meet the G20 Fellowship – Voices for Land fellows",
+        image:
+          "assets/img/impact/journalism-media-mass-communication/Meet the G20 Fellowship – Voices for Land fellows.png",
+        description:
+          "Land is being degraded worldwide at a rapid pace, yet stories about desertification are rarely told. That’s why we've partnered with @UNCCD @g20landinitiative to support five incredible digital content...",
+        link: "https://www.instagram.com/p/DaSE78BEr9u/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA%3D%3D&img_index=5",
+        backup_image: "https://drive.google.com/file/d/1dOtb5N9yZzcszcjUkxXeM1DypiGR-DLn/view?usp=sharing",
       },
     ],
   },
@@ -19322,6 +19521,17 @@ const impacts = [
           "Exciting news! I’ll be in Finland (Helsinki) and Lithuania (Vilnius) in the Second week of September and would like to connect with the Finnish and Lithuanian communities. If you're passionate about precision agriculture and climate action in the Global South and Europe, let’s meet up. Please send me a message so we can schedule a convenient time.",
         link: "https://www.linkedin.com/posts/lilanofficial_food-agriculture-climate-activity-7232802314900684800-hULd?utm_source=share&utm_medium=member_desktop",
         backup_image: "https://drive.google.com/file/d/13znoyY-qKKUAqd5KwEnH7Y6NRr4F4u0o/view?usp=drive_link",
+      },
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "Calling the Nepal network",
+        image: "assets/img/impact/nature-based-explorations/Calling the Nepal network.jpg",
+        description:
+          "I’m heading to Kathmandu in mid-December for a few weeks, and I’d love to meet the people shaping what’s next...",
+        link: "https://lnkd.in/p/gC_zn7Es",
+        backup_image: "https://drive.google.com/file/d/1CczCkBgbGeqX9g9sY2-aWKMYidTWbttb/view?usp=sharing",
       },
       {
         date: "February 2026",
@@ -20096,6 +20306,42 @@ const impacts = [
 
   {
     filter: "filter-history-culture-art-archeology",
+    id: "16.22",
+    title: "Podcasting Rooted in Indigenous Wisdom: Restoring Our Land, Reconnecting with Nature, and Cultivating Equality",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "Intergenerational Collaboration Initiative",
+        source_link: "https://www.linkedin.com/company/intergenerational-initiative/posts/",
+        title: "Indigenous Wisdom: Restoring Our Connection with Land and Nature",
+        image: "assets/img/impact/history-culture-art-archeology/Indigenous Wisdom Restoring Our Connection with Land and Nature.jpg",
+        description:
+          "What can Indigenous wisdom teach us about restoring our relationship with the land and building a more sustainable and equitable future?",
+        link: "https://lnkd.in/p/gzJpBRQn",
+        backup_image: "https://drive.google.com/file/d/1nUf47rTsVV3SM-JB0JS52oLZ1GsN2GPp/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-history-culture-art-archeology",
+    id: "16.21",
+    title: "Visiting the University of Oxford's Pitt Rivers Museum",
+    slides: [
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "Decolonising Museums: Returning Ancestral Remains and Restoring Indigenous Dignity",
+        image: "assets/img/impact/history-culture-art-archeology/Decolonising Museums.jpg",
+        description:
+          "Earlier this month, University of Oxford's The Pitt Rivers Museum returned to the Naga people of North East India the ancestral remains of 39 Naga individuals, taken during British colonial rule and brought...",
+        link: "https://lnkd.in/p/geY37itN",
+        backup_image: "https://drive.google.com/file/d/1YKqVr38lbFabQRL_Ut4JnjecgJsrVjjh/view?usp=sharing",
+      },
+    ],
+  },
+  {
+    filter: "filter-history-culture-art-archeology",
     id: "16.20",
     title: "Colours of Ostrava Street Fusion Dance Engagement",
     slides: [
@@ -20670,6 +20916,17 @@ const impacts = [
           "Over the coming weeks, I will be in Vienna and Graz (from next week until the second week of July) and would welcome the opportunity to connect with individuals and organizations working at the intersection of sustainability, innovation, and systems transformation...",
         link: "https://www.linkedin.com/posts/lilanofficial_austria-prague-eu-ugcPost-7476886588703105024-LW4X/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACgjOPABkeV8etlFViTZX7eF8rOGjpwgHME",
         backup_image: "https://drive.google.com/file/d/16SP-u6V752gD9gsQg4J8eHDrnS2f8R5D/view?usp=sharing",
+      },
+      {
+        date: "November 2026",
+        source_name: "LinkedIn",
+        source_link: "https://www.linkedin.com/in/lilanofficial/",
+        title: "Calling the Nepal network",
+        image: "assets/img/impact/public-policy/Calling the Nepal network.jpg",
+        description:
+          "I’m heading to Kathmandu in mid-December for a few weeks, and I’d love to meet the people shaping what’s next...",
+        link: "https://lnkd.in/p/gC_zn7Es",
+        backup_image: "https://drive.google.com/file/d/1CczCkBgbGeqX9g9sY2-aWKMYidTWbttb/view?usp=sharing",
       },
       {
         date: "August 2025",
