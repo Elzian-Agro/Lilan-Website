@@ -3,19 +3,19 @@ const meadia = [
     filter: "filter-podcast",
     date: "November 29, 2026",
     title: "Rooted in Indigenous Wisdom: Restoring Our Land, Reconnecting with Nature, and Cultivating Equality",
-    url: "https://www.intergenerational.world/#episodes/episode-03",
+    url: "https://www.intergenerational.world/#/environment-episode-03-Rooted_in_Indigenous_Wisdom",
   },
   {
     filter: "filter-podcast",
     date: "November 26, 2026",
     title: "Beyond Fear: Cultivating Courage for a Sustainable Agricultural Future",
-    url: "https://www.intergenerational.world/#episodes/episode-02",
+    url: "https://www.intergenerational.world/#/agriculture-episode-02-Beyond_Fear",
   },
   {
     filter: "filter-podcast",
     date: "May 29, 2026",
     title: "Analog Forestry for Regenerative Agriculture",
-    url: "https://www.intergenerational.world/#episodes/episode-01",
+    url: "https://www.intergenerational.world/#/environment-episode-01-Analog_Forestry_for_Regenerative_Agriculture",
   },
 
   {
