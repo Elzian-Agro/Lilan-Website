@@ -1800,8 +1800,12 @@ section,
 .logo-track {
   display: flex;
   width: max-content;
-  /* moves left -> right */
-  animation: logo-scroll 180s linear infinite;
+  animation: logo-scroll 300s linear infinite;
+  animation-play-state: paused;          /* wait until the section is visible */
+}
+
+.logo-marquee.in-view .logo-track {
+  animation-play-state: running;         /* start when scrolled into view */
 }
 
 .logo-marquee:hover .logo-track {
@@ -1810,10 +1814,11 @@ section,
 
 .logo-group {
   display: flex;
+  flex-direction: row-reverse;  
   align-items: center;
   justify-content: space-around;
   flex-shrink: 0;
-  min-width: 100vw;      /* keeps the loop seamless even with few logos */
+  min-width: 100vw;   
   gap: 60px;
   padding: 0 30px;
   margin: 0;
@@ -1845,16 +1850,11 @@ section,
 }
 
 @keyframes logo-scroll {
-  from { transform: translateX(-50%); }
-  to   { transform: translateX(0); }
+  from { transform: translateX(calc(-66.6667% + 100vw)); }
+  to   { transform: translateX(calc(-33.3333% + 100vw)); }
 }
 
 @media (max-width: 768px) {
   .logo-group { gap: 40px; }
   .logo-group img { height: 38px; }
-  .logo-track { animation-duration: 22s; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .logo-track { animation: none; }
 }
